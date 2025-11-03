@@ -1,0 +1,146 @@
+/* Estilo general */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #f4f9f9;
+  color: #333;
+}
+
+/* Barra de navegación */
+.navbar {
+  background-color: #a8dadc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+  font-weight: 700;
+  color: #1d3557;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #1d3557;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #457b9d;
+}
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+/* Tarjeta del formulario */
+.form-card {
+  background: #fff;
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 480px;
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #1d3557;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+label {
+  font-weight: 500;
+}
+
+input {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+input:focus {
+  border-color: #457b9d;
+  outline: none;
+}
+
+/* Botón */
+button {
+  background-color: #457b9d;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #1d3557;
+}
+
+/* Tabla */
+.list-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+}
+
+.list-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.list-card th, .list-card td {
+  padding: 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.list-card th {
+  background-color: #f1faee;
+  color: #1d3557;
+}
+
+/* Mensaje */
+#mensaje {
+  margin-top: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background-color: #a8dadc;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  color: #1d3557;
+  font-weight: 500;
+}
